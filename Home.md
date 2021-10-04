@@ -5,9 +5,9 @@ Pycharm	https://www.jetbrains.com/pycharm/download/download-thanks.html?platform
 chromeDriver	https://chromedriver.storage.googleapis.com/index.html?path=93.0.4577.15/
 
 ## Installation process : 
-Step 1 : Download python from above link and Install it.
-Step 2 : Download Pycharm from above link and install it.
-Step 3 : Download the chrome driver but extract to the project folder after creating any project.
+# Step 1 : Download python from above link and Install it.
+## Step 2 : Download Pycharm from above link and install it.
+### Step 3 : Download the chrome driver but extract to the project folder after creating any project.
         Note : If you are facing any issues about chrome driver download the geckodriver for Firefox browser. Process is same as chrome driver.
 
 ### Problems faced after installation :
